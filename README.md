@@ -109,7 +109,7 @@ health-insurance-prediction
 
 1. Clone the repository
 
-git clone https://github.com/your-username/health-insurance-prediction.git
+git clone https://github.com/rajdattasonwane-stack/health-insurance-prediction.git
 
 2. Navigate to the project folder
 
